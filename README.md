@@ -1,42 +1,49 @@
-# Hi, I'm Priyanshu Shrivastav 👋
 
-### Aspiring Full Stack Developer | BCA Student | Tech Enthusiast
+<h1 align="center">Hey there, I'm Priyanshu 👋</h1>
 
-I am a BCA student at Indira Gandhi National Open University (IGNOU), passionate about building websites and learning modern web technologies.
+<h3 align="center">Aspiring Full Stack Developer | BCA Student</h3>
 
-- 🌱 Currently learning **JavaScript and Full Stack Web Development**
-- 💻 Interested in **MERN Stack Development**
-- 🚀 Building projects and improving my development skills
+<p align="center">
+  Building my skills, creating projects, and learning something new every day.
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 BCA Student at IGNOU
+- 🌱 Currently learning JavaScript and Full Stack Development
+- 💻 Interested in Web Development and Software Engineering
+- 🚀 Building projects to improve my practical skills
 - 🎯 Goal: Become a skilled Full Stack Developer
 - 🤝 Open to learning, collaboration and internship opportunities
 
-### 🛠️ Tech Stack
+### 🛠️ Technologies & Tools
 
-**Currently Working With:**
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- GitHub
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+</p>
 
-**Currently Learning:**
-- React.js
-- Node.js
-- Express.js
-- MongoDB
+### 📚 Currently Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" />
+</p>
 
 ### 📌 My Goals
 
 - Build real-world web development projects
-- Contribute to open-source projects
 - Improve problem-solving skills
+- Contribute to open-source projects
 - Become internship-ready
 
-### 🤝 Connect With Me
+### 📫 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/priyanshu-shrivastav-b0626b454/
-- GitHub: https://github.com/priyanshushrivastav600-ops
+- LinkedIn: [Priyanshu Shrivastav](https://www.linkedin.com/in/priyanshu-shrivastav-b0626b454/)
+- GitHub: [@priyanshushrivastav600-ops](https://github.com/priyanshushrivastav600-ops)
 
 ---
 
-⭐ *"Building, Learning, and Growing Every Day."*
+<p align="center">
+  <i>Learning. Building. Improving. 🚀</i>
+</p>

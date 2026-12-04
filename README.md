@@ -47,3 +47,17 @@
 <p align="center">
   <i>Learning. Building. Improving. 🚀</i>
 </p>
+
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanshushrivastav600-ops&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshushrivastav600-ops&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=priyanshushrivastav600-ops&theme=tokyonight&hide_border=true" />
+</p>
